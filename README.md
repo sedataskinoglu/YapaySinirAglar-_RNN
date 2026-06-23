@@ -1,1 +1,1 @@
-# YapaySinirAglar-_RNN
+# YapaySinirAglari_RNN
